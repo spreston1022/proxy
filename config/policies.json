@@ -1,14 +1,6 @@
 {
   "policies": [
     {
-      "name": "log-client-ip",
-      "policyType": "log-client-ip-inbound",
-      "handler": {
-        "export": "LogClientIpInboundPolicy",
-        "module": "$import(./modules/log-client-ip)"
-      }
-    },
-    {
       "name": "log-mcp-call",
       "policyType": "log-mcp-call-inbound",
       "handler": {
